@@ -1,0 +1,264 @@
+/* ==========================================================================
+   Feuille de style globale — CV Éditorial d'Ahmed Sektaoui
+   Design typographique sans photo, thème clair par défaut, mode sombre,
+   support natif RTL/LTR via propriétés logiques CSS et optimisation @media print.
+   ========================================================================== */
+
+:root {
+  /* Palette Thème Clair (par défaut) */
+  --fond-page: #f8f7f4;
+  --fond-surface: #ffffff;
+  --fond-surface-attenue: #f1efe9;
+  --fond-entete: rgba(248, 247, 244, 0.88);
+  --texte-principal: #0f172a;
+  --texte-secondaire: #475569;
+  --texte-discret: #64748b;
+  --accent-primaire: #0f4c81;
+  --accent-primaire-survol: #0a365c;
+  --accent-primaire-doux: rgba(15, 76, 129, 0.08);
+  --accent-secondaire: #0d9488;
+  --accent-secondaire-doux: rgba(13, 148, 136, 0.1);
+  --bordure-fine: #e2dfd7;
+  --bordure-accent: #cbd5e1;
+  --ombre-carte: 0 1px 3px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.04);
+  --ombre-survol: 0 10px 30px rgba(15, 76, 129, 0.09);
+
+  /* Typographie éditoriale */
+  --police-titre: 'Fraunces', 'IBM Plex Sans Arabic', Georgia, serif;
+  --police-corps: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  --police-code: 'JetBrains Mono', 'IBM Plex Sans Arabic', monospace;
+
+  /* Espacements et rayons */
+  --largeur-max: 1120px;
+  --hauteur-entete: 72px;
+  --rayon-carte: 14px;
+  --rayon-pill: 9999px;
+}
+
+/* Thème Sombre activé via [data-theme="sombre"] */
+[data-theme='sombre'] {
+  --fond-page: #0b1120;
+  --fond-surface: #111827;
+  --fond-surface-attenue: #1e293b;
+  --fond-entete: rgba(11, 17, 32, 0.88);
+  --texte-principal: #f8fafc;
+  --texte-secondaire: #cbd5e1;
+  --texte-discret: #94a3b8;
+  --accent-primaire: #38bdf8;
+  --accent-primaire-survol: #7dd3fc;
+  --accent-primaire-doux: rgba(56, 189, 248, 0.12);
+  --accent-secondaire: #2dd4bf;
+  --accent-secondaire-doux: rgba(45, 212, 191, 0.12);
+  --bordure-fine: #1e293b;
+  --bordure-accent: #334155;
+  --ombre-carte: 0 1px 3px rgba(0, 0, 0, 0.25), 0 10px 30px rgba(0, 0, 0, 0.28);
+  --ombre-survol: 0 14px 34px rgba(56, 189, 248, 0.12);
+}
+
+/* Ajustement typographique spécifique au sens RTL (Arabe) */
+[dir='rtl'] {
+  --police-titre: 'IBM Plex Sans Arabic', 'Fraunces', sans-serif;
+  --police-corps: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--hauteur-entete) + 24px);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--fond-page);
+  color: var(--texte-principal);
+  font-family: var(--police-corps);
+  line-height: 1.65;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+[dir='rtl'] body {
+  line-height: 1.78;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--police-titre);
+  color: var(--texte-principal);
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent-primaire);
+  text-decoration: none;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-primaire-survol);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Conteneur principal centré */
+.conteneur-editorial {
+  width: 100%;
+  max-width: var(--largeur-max);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+/* En-tête de section harmonisé */
+.section-cv {
+  padding-block: 3.25rem;
+  border-top: 1px solid var(--bordure-fine);
+}
+
+.entete-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.etiquette-section {
+  display: inline-block;
+  font-family: var(--police-code);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-primaire);
+  margin-bottom: 0.45rem;
+}
+
+.titre-section {
+  font-size: clamp(1.55rem, 2.5vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.sous-titre-section {
+  color: var(--texte-secondaire);
+  font-size: 0.96rem;
+  margin-top: 0.35rem;
+}
+
+/* Badges technologiques partagés */
+.badge-tech {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.26rem 0.68rem;
+  border-radius: var(--rayon-pill);
+  background-color: var(--fond-surface-attenue);
+  border: 1px solid var(--bordure-fine);
+  color: var(--texte-principal);
+  font-family: var(--police-code);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.badge-tech:hover {
+  border-color: var(--accent-primaire);
+  background-color: var(--accent-primaire-doux);
+}
+
+/* Liens externes cliquables insérés dans les descriptions d'expériences */
+.lien-experience {
+  color: var(--accent-primaire);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}
+
+/* ==========================================================================
+   OPTIMISATION IMPRESSION & EXPORT PDF (@media print)
+   ========================================================================== */
+@page {
+  size: A4;
+  margin: 12mm 13mm;
+}
+
+@media print {
+  /* Force le thème clair papier pour un rendu PDF net et économique */
+  :root,
+  [data-theme='sombre'] {
+    --fond-page: #ffffff !important;
+    --fond-surface: #ffffff !important;
+    --fond-surface-attenue: #f4f4f5 !important;
+    --texte-principal: #0f172a !important;
+    --texte-secondaire: #334155 !important;
+    --texte-discret: #475569 !important;
+    --accent-primaire: #0f4c81 !important;
+    --accent-primaire-doux: #eef4fa !important;
+    --bordure-fine: #cbd5e1 !important;
+    --ombre-carte: none !important;
+  }
+
+  html {
+    font-size: 13.5px;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    line-height: 1.48 !important;
+  }
+
+  /* Masque tous les contrôles interactifs superflus sur papier */
+  .no-imprimer {
+    display: none !important;
+  }
+
+  .conteneur-editorial {
+    max-width: 100% !important;
+    padding-inline: 0 !important;
+  }
+
+  .section-cv {
+    padding-block: 1.25rem !important;
+    border-top: 1px solid #cbd5e1 !important;
+  }
+
+  /* Évite de couper une carte d'expérience ou de formation entre deux pages */
+  .carte-experience,
+  .carte-formation,
+  .carte-domaine,
+  .bloc-sommaire {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+  }
+
+  /* Force l'affichage complet de toutes les tâches lors de l'impression */
+  .liste-taches-repliable {
+    display: block !important;
+  }
+
+  a {
+    color: #0f4c81 !important;
+    text-decoration: none !important;
+  }
+}

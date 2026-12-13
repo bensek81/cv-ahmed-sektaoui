@@ -1,0 +1,28 @@
+<section id="competences" class="section-cv">
+  <div class="conteneur-editorial">
+    <div class="entete-section">
+      <div>
+        <span class="etiquette-section">01 · {{ donnees().navigation.competences }}</span>
+        <h2 class="titre-section">{{ donnees().interface.titreConnaissancesInformatiques }}</h2>
+        <p class="sous-titre-section">{{ donnees().interface.sousTitreConnaissances }}</p>
+      </div>
+    </div>
+
+    <div class="grille-domaines">
+      @for (domaine of donnees().domainesInformatiques; track domaine.id) {
+        <article class="carte-domaine">
+          <header class="entete-domaine">
+            <h3 class="titre-domaine">{{ domaine.titre }}</h3>
+            <span class="compteur-elements" dir="ltr">{{ domaine.elements.length }}</span>
+          </header>
+
+          <div class="nuage-badges" dir="ltr">
+            @for (element of domaine.elements; track element) {
+              <span class="badge-tech">{{ element }}</span>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

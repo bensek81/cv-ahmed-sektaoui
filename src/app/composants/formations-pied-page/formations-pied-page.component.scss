@@ -1,0 +1,106 @@
+.carte-autre-experience {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--rayon-carte);
+  background-color: var(--fond-surface);
+  border: 1px solid var(--bordure-fine);
+  border-inline-start: 4px solid var(--accent-secondaire);
+  box-shadow: var(--ombre-carte);
+}
+
+.grille-formations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.15rem;
+}
+
+.carte-formation {
+  padding: 1.45rem;
+  border-radius: var(--rayon-carte);
+  background-color: var(--fond-surface);
+  border: 1px solid var(--bordure-fine);
+  box-shadow: var(--ombre-carte);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.badge-annee {
+  align-self: flex-start;
+  display: inline-flex;
+  padding: 0.22rem 0.68rem;
+  border-radius: var(--rayon-pill);
+  background-color: var(--accent-primaire-doux);
+  color: var(--accent-primaire);
+  font-family: var(--police-code);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.titre-carte {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.etablissement-texte {
+  color: var(--texte-secondaire);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.lieu-formation {
+  color: var(--texte-discret);
+  font-size: 0.85rem;
+}
+
+.pied-de-page {
+  margin-top: 1rem;
+  padding-block: 2.5rem 3rem;
+  border-top: 2px solid var(--bordure-fine);
+  background-color: var(--fond-surface);
+}
+
+.contenu-pied {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bandeau-references {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bordure-fine);
+}
+
+.texte-references {
+  font-family: var(--police-titre);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--texte-principal);
+}
+
+.liens-pied {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.barre-legale {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.84rem;
+  color: var(--texte-discret);
+}

@@ -1,0 +1,65 @@
+.grille-domaines {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.15rem;
+}
+
+.carte-domaine {
+  padding: 1.35rem;
+  border-radius: var(--rayon-carte);
+  background-color: var(--fond-surface);
+  border: 1px solid var(--bordure-fine);
+  box-shadow: var(--ombre-carte);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.carte-domaine:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ombre-survol);
+  border-color: var(--bordure-accent);
+}
+
+.entete-domaine {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--bordure-fine);
+}
+
+.titre-domaine {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--texte-principal);
+}
+
+.compteur-elements {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 24px;
+  padding-inline: 0.45rem;
+  border-radius: var(--rayon-pill);
+  background-color: var(--accent-primaire-doux);
+  color: var(--accent-primaire);
+  font-family: var(--police-code);
+  font-size: 0.74rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.nuage-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  justify-content: flex-start;
+}
+
+[dir='rtl'] .nuage-badges {
+  justify-content: flex-end;
+}

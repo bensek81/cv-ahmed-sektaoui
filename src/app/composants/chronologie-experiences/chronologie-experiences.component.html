@@ -1,0 +1,120 @@
+<section id="experiences" class="section-cv">
+  <div class="conteneur-editorial">
+    <div class="entete-section">
+      <div>
+        <span class="etiquette-section">02 · {{ donnees().navigation.experiences }}</span>
+        <h2 class="titre-section">{{ donnees().interface.titreExperiencesTravail }}</h2>
+        <p class="sous-titre-section">{{ donnees().interface.sousTitreExperiences }}</p>
+      </div>
+
+      <!-- Outils de filtrage et pliage/dépliage masqués à l'impression -->
+      <div class="barre-outils-timeline no-imprimer">
+        <div class="groupe-filtres" role="group" [attr.aria-label]="donnees().interface.titreExperiencesTravail">
+          <button
+            type="button"
+            class="bouton-filtre"
+            [class.actif]="filtreActif() === 'toutes'"
+            (click)="definirFiltre('toutes')"
+          >
+            {{ donnees().interface.filtreToutes }}
+          </button>
+          <button
+            type="button"
+            class="bouton-filtre"
+            [class.actif]="filtreActif() === 'developpement'"
+            (click)="definirFiltre('developpement')"
+          >
+            {{ donnees().interface.filtreDeveloppement }}
+          </button>
+          <button
+            type="button"
+            class="bouton-filtre"
+            [class.actif]="filtreActif() === 'relationClient'"
+            (click)="definirFiltre('relationClient')"
+          >
+            {{ donnees().interface.filtreRelationClient }}
+          </button>
+        </div>
+
+        <div class="groupe-pliage">
+          <button type="button" class="bouton-secondaire" (click)="toutDeplier()">
+            {{ donnees().interface.boutonToutDeplier }}
+          </button>
+          <button type="button" class="bouton-secondaire" (click)="toutReplier()">
+            {{ donnees().interface.boutonToutReplier }}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chronologie verticale utilisant les propriétés logiques CSS pour RTL/LTR -->
+    <div class="chronologie-verticale">
+      @for (experience of experiencesFiltrees(); track experience.id) {
+        <article class="noeud-experience">
+          <span class="pastille-chronologie" aria-hidden="true"></span>
+
+          <div class="carte-experience">
+            <header class="entete-experience">
+              <div class="bloc-titre-experience">
+                <div class="ligne-periode">
+                  <span class="badge-periode" dir="ltr">{{ experience.periode }}</span>
+                  <span class="lieu-experience">{{ experience.entreprise }} · {{ experience.lieu }}</span>
+                </div>
+                <h3 class="poste-experience">{{ experience.poste }}</h3>
+              </div>
+
+              <button
+                type="button"
+                class="bouton-replier no-imprimer"
+                (click)="basculerDetailsExperience(experience.id)"
+                [attr.aria-expanded]="estDepliee(experience.id)"
+                [attr.aria-label]="experience.poste"
+              >
+                <span class="chevron" [class.replie]="!estDepliee(experience.id)" aria-hidden="true">▾</span>
+              </button>
+            </header>
+
+            <!-- Badges technologiques -->
+            @if (experience.technologies && experience.technologies.length > 0) {
+              <div class="ligne-technologies">
+                @if (experience.etiquetteTechnologies) {
+                  <span class="etiquette-tech">{{ experience.etiquetteTechnologies }} :</span>
+                }
+                <div class="nuage-tech" dir="ltr">
+                  @for (tech of experience.technologies; track tech) {
+                    <span class="badge-tech">{{ tech }}</span>
+                  }
+                </div>
+              </div>
+            }
+
+            <!-- Liste des réalisations et tâches -->
+            @if (estDepliee(experience.id)) {
+              <ul class="liste-taches liste-taches-repliable">
+                @for (tache of experience.taches; track tache) {
+                  <li>
+                    @for (segment of segmenterTexteAvecLiens(tache); track $index) {
+                      @if (segment.estLien) {
+                        <a
+                          [href]="segment.url"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="lien-experience"
+                          dir="ltr"
+                        >
+                          {{ segment.contenu }}
+                        </a>
+                      } @else {
+                        <span>{{ segment.contenu }}</span>
+                      }
+                    }
+                  </li>
+                }
+              </ul>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

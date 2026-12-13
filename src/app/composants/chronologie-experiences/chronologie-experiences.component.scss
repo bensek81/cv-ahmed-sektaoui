@@ -1,0 +1,201 @@
+.barre-outils-timeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.groupe-filtres,
+.groupe-pliage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.bouton-filtre,
+.bouton-secondaire {
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--rayon-pill);
+  border: 1px solid var(--bordure-accent);
+  background-color: var(--fond-surface);
+  color: var(--texte-secondaire);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.bouton-filtre.actif {
+  background-color: var(--accent-primaire);
+  border-color: var(--accent-primaire);
+  color: #ffffff;
+}
+
+[data-theme='sombre'] .bouton-filtre.actif {
+  color: #0b1120;
+}
+
+/* Ligne verticale de la timeline pilotée par des propriétés logiques RTL/LTR */
+.chronologie-verticale {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  padding-inline-start: 1.9rem;
+}
+
+.chronologie-verticale::before {
+  content: '';
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  inset-inline-start: 0.48rem;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent-primaire), var(--bordure-fine));
+}
+
+.noeud-experience {
+  position: relative;
+}
+
+.pastille-chronologie {
+  position: absolute;
+  top: 1.45rem;
+  inset-inline-start: -1.8rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--fond-surface);
+  border: 3px solid var(--accent-primaire);
+  box-shadow: 0 0 0 4px var(--fond-page);
+}
+
+.carte-experience {
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--rayon-carte);
+  background-color: var(--fond-surface);
+  border: 1px solid var(--bordure-fine);
+  box-shadow: var(--ombre-carte);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carte-experience:hover {
+  border-color: var(--bordure-accent);
+  box-shadow: var(--ombre-survol);
+}
+
+.entete-experience {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.bloc-titre-experience {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ligne-periode {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.badge-periode {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--rayon-pill);
+  background-color: var(--accent-primaire-doux);
+  color: var(--accent-primaire);
+  font-family: var(--police-code);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.lieu-experience {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--texte-secondaire);
+}
+
+.poste-experience {
+  font-size: 1.22rem;
+  font-weight: 700;
+}
+
+.bouton-replier {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--bordure-fine);
+  background-color: var(--fond-surface-attenue);
+  color: var(--texte-principal);
+  flex-shrink: 0;
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+}
+
+.chevron.replie {
+  transform: rotate(-90deg);
+}
+
+.ligne-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.etiquette-tech {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--texte-discret);
+}
+
+.nuage-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.liste-taches {
+  margin: 1rem 0 0;
+  padding-inline-start: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  color: var(--texte-secondaire);
+  font-size: 0.95rem;
+}
+
+.liste-taches li::marker {
+  color: var(--accent-primaire);
+}
+
+@media (max-width: 600px) {
+  .chronologie-verticale {
+    padding-inline-start: 1.35rem;
+  }
+
+  .chronologie-verticale::before {
+    inset-inline-start: 0.35rem;
+  }
+
+  .pastille-chronologie {
+    inset-inline-start: -1.35rem;
+    width: 12px;
+    height: 12px;
+  }
+
+  .carte-experience {
+    padding: 1.1rem;
+  }
+}

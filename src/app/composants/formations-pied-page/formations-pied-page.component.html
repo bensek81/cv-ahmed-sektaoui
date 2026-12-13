@@ -1,0 +1,68 @@
+<!-- Section Autre Expérience -->
+<section class="section-cv">
+  <div class="conteneur-editorial">
+    <div class="entete-section">
+      <div>
+        <span class="etiquette-section">03 · {{ donnees().interface.titreAutreExperience }}</span>
+        <h2 class="titre-section">{{ donnees().interface.titreAutreExperience }}</h2>
+      </div>
+    </div>
+
+    <article class="carte-autre-experience carte-formation">
+      <div class="infos-autre">
+        <h3 class="titre-carte">{{ donnees().autreExperience.poste }}</h3>
+        <p class="etablissement-texte">
+          {{ donnees().autreExperience.organisme }} · {{ donnees().autreExperience.lieu }}
+        </p>
+      </div>
+      <span class="badge-annee" dir="ltr">{{ donnees().autreExperience.periode }}</span>
+    </article>
+  </div>
+</section>
+
+<!-- Section Formation et cours complémentaires -->
+<section id="formations" class="section-cv">
+  <div class="conteneur-editorial">
+    <div class="entete-section">
+      <div>
+        <span class="etiquette-section">04 · {{ donnees().navigation.formations }}</span>
+        <h2 class="titre-section">{{ donnees().interface.titreFormation }}</h2>
+        <p class="sous-titre-section">{{ donnees().interface.sousTitreFormation }}</p>
+      </div>
+    </div>
+
+    <div class="grille-formations">
+      @for (formation of donnees().formations; track formation.intitule) {
+        <article class="carte-formation">
+          <span class="badge-annee" dir="ltr">{{ formation.periode }}</span>
+          <h3 class="titre-carte">{{ formation.intitule }}</h3>
+          <p class="etablissement-texte">{{ formation.etablissement }}</p>
+          <p class="lieu-formation">{{ formation.lieu }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Pied de page éditorial avec mention Références et Mentions légales -->
+<footer class="pied-de-page" role="contentinfo">
+  <div class="conteneur-editorial contenu-pied">
+    <div class="bandeau-references">
+      <p class="texte-references">{{ donnees().piedDePage.mentionReferences }}</p>
+      <div class="liens-pied no-imprimer">
+        <a [href]="donnees().identite.telephoneLien" dir="ltr">
+          {{ donnees().identite.telephoneAffiche }}
+        </a>
+        <span aria-hidden="true">·</span>
+        <a [href]="'mailto:' + donnees().identite.email" dir="ltr">
+          {{ donnees().identite.email }}
+        </a>
+      </div>
+    </div>
+
+    <div class="barre-legale">
+      <p class="mentions-legales">{{ donnees().piedDePage.mentionsLegales }}</p>
+      <p class="droits">{{ donnees().piedDePage.droitsReserves }}</p>
+    </div>
+  </div>
+</footer>

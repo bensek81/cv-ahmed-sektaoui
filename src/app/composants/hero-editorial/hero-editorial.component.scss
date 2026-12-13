@@ -1,0 +1,257 @@
+.hero-editorial {
+  padding-block: 3rem 2.75rem;
+}
+
+.rangee-statut {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.pastille-disponibilite {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--rayon-pill);
+  background-color: var(--accent-secondaire-doux);
+  color: var(--accent-secondaire);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.point-statut {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent-secondaire);
+}
+
+.badge-edition {
+  font-family: var(--police-code);
+  font-size: 0.75rem;
+  color: var(--texte-discret);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.grille-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.nom-principal {
+  font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.65rem;
+}
+
+.titre-metier {
+  font-size: clamp(1.1rem, 2vw, 1.38rem);
+  font-weight: 600;
+  color: var(--accent-primaire);
+  margin-bottom: 1rem;
+}
+
+.resume-editorial {
+  font-size: 1.03rem;
+  color: var(--texte-secondaire);
+  max-width: 62ch;
+  margin-bottom: 1.8rem;
+}
+
+.grille-indicateurs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.85rem;
+}
+
+.carte-indicateur,
+.carte-contact {
+  border-radius: var(--rayon-carte);
+  background-color: var(--fond-surface);
+  border: 1px solid var(--bordure-fine);
+  box-shadow: var(--ombre-carte);
+}
+
+.carte-indicateur {
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.valeur-indicateur {
+  font-family: var(--police-titre);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--texte-principal);
+}
+
+.libelle-indicateur {
+  font-size: 0.8rem;
+  color: var(--texte-discret);
+}
+
+.carte-contact {
+  padding: 1.5rem;
+}
+
+.titre-encadre {
+  font-size: 1.15rem;
+  margin-bottom: 1.1rem;
+}
+
+.liste-coordonnees {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.liste-coordonnees li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.icone-cercle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background-color: var(--accent-primaire-doux);
+  color: var(--accent-primaire);
+  flex-shrink: 0;
+}
+
+.icone-cercle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.contenu-coord {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.lien-principal,
+.texte-coord {
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: var(--texte-principal);
+  word-break: break-word;
+}
+
+.liens-rapides-tel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.puce-action {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--rayon-pill);
+  background-color: var(--accent-primaire-doux);
+  color: var(--accent-primaire);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.puce-action.whatsapp {
+  background-color: var(--accent-secondaire-doux);
+  color: var(--accent-secondaire);
+}
+
+.sous-bloc-langues {
+  margin-top: 1.35rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--bordure-fine);
+}
+
+.sous-titre-encadre {
+  font-family: var(--police-code);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-primaire);
+  margin-bottom: 0.75rem;
+}
+
+.liste-langues-parlees {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.badge-langue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--rayon-pill);
+  background-color: var(--fond-surface-attenue);
+  border: 1px solid var(--bordure-fine);
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.precision-langue {
+  color: var(--accent-primaire);
+  font-family: var(--police-code);
+  font-size: 0.76rem;
+}
+
+.bloc-sommaire-competences {
+  margin-top: 2rem;
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--rayon-carte);
+  background-color: var(--fond-surface);
+  border: 1px solid var(--bordure-fine);
+  border-inline-start: 4px solid var(--accent-primaire);
+}
+
+.grille-sommaire {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem 1.25rem;
+}
+
+.item-sommaire {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  font-weight: 500;
+  color: var(--texte-principal);
+}
+
+.marqueur-losange {
+  color: var(--accent-primaire);
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 900px) {
+  .grille-hero {
+    grid-template-columns: 1.35fr 0.9fr;
+    gap: 2.5rem;
+  }
+}

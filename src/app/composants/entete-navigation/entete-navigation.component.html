@@ -1,0 +1,130 @@
+<header class="entete-fixe no-imprimer" role="banner">
+  <div class="conteneur-editorial barre-entete">
+    <!-- Monogramme typographique sans photo -->
+    <a class="marque-cv" href="#profil" (click)="fermerMenuMobile()">
+      <span class="monogramme" aria-hidden="true">{{ donnees().identite.initiales }}</span>
+      <span class="nom-marque">{{ donnees().identite.nomComplet }}</span>
+    </a>
+
+    <!-- Navigation principale Desktop -->
+    <nav class="navigation-principale" [attr.aria-label]="donnees().navigation.profil">
+      <a href="#profil">{{ donnees().navigation.profil }}</a>
+      <a href="#competences">{{ donnees().navigation.competences }}</a>
+      <a href="#experiences">{{ donnees().navigation.experiences }}</a>
+      <a href="#formations">{{ donnees().navigation.formations }}</a>
+      <a href="#contact">{{ donnees().navigation.contact }}</a>
+    </nav>
+
+    <!-- Actions rapides : Sélecteur de langue, Mode sombre, Imprimer PDF -->
+    <div class="zone-actions">
+      <!-- Sélecteur de langue bien visible avec indicateur RTL pour l'arabe -->
+      <div class="boite-selecteur-langue">
+        <label class="sr-uniquement" for="selecteur-langue">
+          {{ donnees().interface.selecteurLangueLibelle }}
+        </label>
+        <svg class="icone-action" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+        </svg>
+        <select
+          id="selecteur-langue"
+          class="selecteur-langue"
+          [value]="serviceTraduction.langueActive()"
+          (change)="selectionnerLangue($event)"
+          [attr.aria-label]="donnees().interface.selecteurLangueLibelle"
+        >
+          @for (langue of serviceTraduction.languesDisponibles; track langue.code) {
+            <option [value]="langue.code">
+              {{ langue.codeCourt }} · {{ langue.nomNatif }}
+            </option>
+          }
+        </select>
+      </div>
+
+      <!-- Bouton Mode Clair / Mode Sombre -->
+      <button
+        type="button"
+        class="bouton-icone"
+        (click)="serviceTheme.basculerTheme()"
+        [attr.aria-label]="
+          serviceTheme.estModeSombre()
+            ? donnees().interface.boutonModeClair
+            : donnees().interface.boutonModeSombre
+        "
+        [title]="
+          serviceTheme.estModeSombre()
+            ? donnees().interface.boutonModeClair
+            : donnees().interface.boutonModeSombre
+        "
+      >
+        @if (serviceTheme.estModeSombre()) {
+          <svg class="icone-action" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
+          </svg>
+        } @else {
+          <svg class="icone-action" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+        }
+      </button>
+
+      <!-- Bouton Imprimer / Télécharger PDF -->
+      <button type="button" class="bouton-pdf" (click)="imprimerCvPdf()">
+        <svg class="icone-action" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+          <rect x="6" y="14" width="12" height="8" rx="1" />
+        </svg>
+        <span class="libelle-pdf">{{ donnees().interface.boutonImprimerPdf }}</span>
+      </button>
+
+      <!-- Bouton hamburger mobile -->
+      <button
+        type="button"
+        class="bouton-menu-mobile"
+        (click)="basculerMenuMobile()"
+        [attr.aria-expanded]="menuMobileOuvert()"
+        [attr.aria-label]="
+          menuMobileOuvert()
+            ? donnees().navigation.fermerMenu
+            : donnees().navigation.ouvrirMenu
+        "
+      >
+        @if (menuMobileOuvert()) {
+          <svg class="icone-action" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        } @else {
+          <svg class="icone-action" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        }
+      </button>
+    </div>
+  </div>
+
+  <!-- Tiroir de navigation Mobile -->
+  @if (menuMobileOuvert()) {
+    <div class="tiroir-mobile">
+      <nav class="liens-mobiles">
+        <a href="#profil" (click)="fermerMenuMobile()">{{ donnees().navigation.profil }}</a>
+        <a href="#competences" (click)="fermerMenuMobile()">{{ donnees().navigation.competences }}</a>
+        <a href="#experiences" (click)="fermerMenuMobile()">{{ donnees().navigation.experiences }}</a>
+        <a href="#formations" (click)="fermerMenuMobile()">{{ donnees().navigation.formations }}</a>
+        <a href="#contact" (click)="fermerMenuMobile()">{{ donnees().navigation.contact }}</a>
+      </nav>
+      <div class="grille-langues-mobile">
+        @for (langue of serviceTraduction.languesDisponibles; track langue.code) {
+          <button
+            type="button"
+            class="pilule-langue"
+            [class.active]="serviceTraduction.langueActive() === langue.code"
+            (click)="choisirLangueDirecte(langue.code)"
+          >
+            {{ langue.codeCourt }} · {{ langue.nomNatif }}
+          </button>
+        }
+      </div>
+    </div>
+  }
+</header>

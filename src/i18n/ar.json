@@ -1,0 +1,318 @@
+{
+  "codeLangue": "ar",
+  "direction": "rtl",
+  "metaTitre": "أحمد سكتاوي — مطور ويب شامل ومستشار تقني",
+  "metaDescription": "السيرة الذاتية التفاعلية لأحمد سكتاوي: مطور ويب شامل، محلل مبرمج ومستشار تقني (المغرب، كندا، فرنسا).",
+  "navigation": {
+    "profil": "الملف الشخصي",
+    "competences": "المهارات",
+    "experiences": "الخبرات",
+    "formations": "التكوين",
+    "contact": "التواصل",
+    "ouvrirMenu": "فتح قائمة التنقل",
+    "fermerMenu": "إغلاق قائمة التنقل"
+  },
+  "interface": {
+    "boutonImprimerPdf": "طباعة / تحميل PDF",
+    "boutonModeSombre": "الوضع الداكن",
+    "boutonModeClair": "الوضع الفاتح",
+    "selecteurLangueLibelle": "لغة السيرة الذاتية",
+    "actionAppeler": "اتصال",
+    "actionWhatsapp": "واتساب",
+    "actionEmail": "إرسال بريد إلكتروني",
+    "titreSommaireCompetences": "ملخص الكفاءات",
+    "titreLanguesParlees": "اللغات المتقنة",
+    "titreConnaissancesInformatiques": "المعارف المعلوماتية والتقنية",
+    "sousTitreConnaissances": "نظرة تقنية شاملة موزعة حسب مجالات الخبرة",
+    "titreExperiencesTravail": "الخبرات المهنية",
+    "sousTitreExperiences": "المسار المهني مرتب زمنياً من الأحدث إلى الأقدم",
+    "filtreToutes": "عرض الكل",
+    "filtreDeveloppement": "التطوير والويب",
+    "filtreRelationClient": "خدمة العملاء",
+    "boutonToutDeplier": "توسيع الكل",
+    "boutonToutReplier": "طي الكل",
+    "titreAutreExperience": "خبرة أخرى",
+    "titreFormation": "التكوين والدورات التكميلية",
+    "sousTitreFormation": "المسار الأكاديمي والشهادات الأوروبية",
+    "titreContactDirect": "بيانات التواصل المباشر",
+    "badgeSansPhoto": "إصدار طباعي أنيق"
+  },
+  "identite": {
+    "nomComplet": "أحمد سكتاوي",
+    "titreProfessionnel": "مطور ويب شامل ومحلل مبرمج (Full-Stack)",
+    "sousTitreEditorial": "تصميم وتطوير تطبيقات الويب المخصصة، هندسة PHP / JavaScript / Angular، إدارة قواعد بيانات Oracle وMySQL، والمواكبة التقنية الدولية.",
+    "statutDisponibilite": "متاح للمشاريع والتعاون المهني",
+    "telephoneAffiche": "0707847648",
+    "telephoneLien": "tel:+212707847648",
+    "whatsappLien": "https://wa.me/212707847648",
+    "email": "ahmedbensek81@gmail.com",
+    "adresse": "الفقيه بن صالح (المغرب) 23200",
+    "initiales": "أ س"
+  },
+  "indicateurs": [
+    { "valeur": "+15 سنة", "libelle": "خبرة في البرمجة والويب" },
+    { "valeur": "4 دول", "libelle": "المغرب، كندا، فرنسا، بريطانيا" },
+    { "valeur": "4 لغات", "libelle": "FR · EN (TOEIC 825) · ES · AR" },
+    { "valeur": "Full-Stack", "libelle": "Angular, Node, PHP, SQL" }
+  ],
+  "sommaireCompetences": [
+    "خبرة في التحليل والتطوير البرمجي",
+    "القدرة على التعلم السريع والتكيف",
+    "روح العمل الجماعي",
+    "مهارة تحليلية عالية"
+  ],
+  "languesParlees": [
+    { "langue": "الفرنسية" },
+    { "langue": "الإنجليزية", "precision": "TOEIC : 825" },
+    { "langue": "الإسبانية" },
+    { "langue": "العربية" }
+  ],
+  "domainesInformatiques": [
+    {
+      "id": "os",
+      "titre": "أنظمة التشغيل",
+      "elements": [
+        "Windows (NT 4.0, 2000, XP)",
+        "Windows Vista",
+        "Windows 7",
+        "Windows 8",
+        "Linux",
+        "Unix"
+      ]
+    },
+    {
+      "id": "langages",
+      "titre": "لغات وأدوات البرمجة",
+      "elements": ["C", "C++", "C#", "Visual Basic", "SQL", "LISP", "ASM", "Prolog", "Java"]
+    },
+    {
+      "id": "web",
+      "titre": "تطوير الويب",
+      "elements": [
+        "HTML",
+        "JavaScript",
+        "PHP4",
+        "PHP5",
+        "Symfony",
+        "Codeigniter",
+        "Magento",
+        "Drupal",
+        "Symfony 2",
+        "CMS DotClear",
+        "CSS",
+        "JEE",
+        "Twig",
+        "Jquery ui"
+      ]
+    },
+    {
+      "id": "admin-bdd",
+      "titre": "أدوات إدارة قواعد البيانات",
+      "elements": ["Hyperion", "SQL DEVELOPER", "PhpMyAdmin"]
+    },
+    {
+      "id": "ide",
+      "titre": "بيئات التطوير",
+      "elements": ["Eclipse", "NetBeans", "Visual Studio (2008)", "Webdev", "Windev"]
+    },
+    {
+      "id": "conception",
+      "titre": "التصميم والنمذجة",
+      "elements": ["UML", "Merise"]
+    },
+    {
+      "id": "bdd",
+      "titre": "قواعد البيانات",
+      "elements": ["Oracle", "MySQL", "Access"]
+    },
+    {
+      "id": "bureautique",
+      "titre": "الأدوات المكتبية",
+      "elements": ["MS-Word", "MS-Excel", "MS-PowerPoint", "MS-Access", "Acrobat Reader"]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "freelance-2019",
+      "poste": "مستقل (Freelance)",
+      "entreprise": "عمل حر - عبر الإنترنت",
+      "lieu": "المغرب",
+      "periode": "2019-2024",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "التقنيات الحديثة",
+      "technologies": ["Angular", "Node.js", "Express", "PHP/SQL", "Firebase", "Cloudflare", "SEO"],
+      "taches": [
+        "تصميم وتطوير ونشر المواقع التعريفية والبوابات المهنية وتطبيقات الويب المتكاملة المخصصة (Angular، Node.js، Express، PHP/SQL، Firebase، Cloudflare).",
+        "إنشاء وإدارة متاجر التجارة الإلكترونية بالكامل (دمج كتالوجات المنتجات، مسارات الطلب، تحسين معدل التحويل والدفع والطلب المباشر).",
+        "دمج واجهات برمجة التطبيقات الخارجية (API)، تطوير حلول الإدارة الخلفية (Back-office)، أتمتة العمليات التجارية وإدارة قواعد البيانات.",
+        "الاستراتيجية الرقمية، تحسين محركات البحث (SEO)، تحسين أداء الويب والمواكبة التقنية للعملاء على الصعيد الدولي."
+      ]
+    },
+    {
+      "id": "acosys-2015",
+      "poste": "مطور PHP وJavaScript",
+      "entreprise": "Acosys Consulting كيبيك",
+      "lieu": "كندا",
+      "periode": "2015-2016",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "التقنيات المستخدمة",
+      "technologies": ["Mysql", "SQL Server Management", "Jquery UI", "Magento", "Drupal", "SVN", "VBA", "VB.NET"],
+      "taches": [
+        "المسؤولية عن إنشاء موقع ويب لتتبع الأخطاء اعتماداً على مصادر برمجية حرة الترخيص.",
+        "تحليل قواعد البيانات مع إعداد المخططات والشروحات التفصيلية.",
+        "الإشراف على مشروع تابع لوزارة الصحة يتعلق بتدخلات الأطباء في جميع أنحاء البلاد لفائدة الأكاديين، وتطوير هذا المشروع بلغة VBA.",
+        "استرجاع ونقل موقع قائم (https://www.medoaffinity.com/) من مزود الاستضافة وإعداد بيئة التطوير، مع إصلاح الأعطال وأخطاء إعادة التوجيه وإنشاء قاعدة بيانات تجريبية مع إدارة البيانات خارج السعة.",
+        "تصحيح تطبيقات أخرى قائمة واقتراح حلول تقنية جديدة.",
+        "حل أخطاء برمجية كبرى متعلقة بإضافة المشتركين وإعداد دليل للاستخدام.",
+        "تحليل وتنفيذ مشروع بلغة VB.NET يخص أيضاً تسجيلات الأكاديين."
+      ]
+    },
+    {
+      "id": "gexel-2015",
+      "poste": "وكيل خدمة العملاء",
+      "entreprise": "Gexel كيبيك",
+      "lieu": "كندا",
+      "periode": "أكتوبر، نوفمبر، ديسمبر 2015",
+      "categorie": "relationClient",
+      "taches": [
+        "الرد على استفسارات العملاء حول المنتجات والخدمات المقدمة وفق احتياجاتهم، وتقديم المساعدة والمعلومات اللازمة."
+      ]
+    },
+    {
+      "id": "sobeys-2013",
+      "poste": "مطور PHP وJavaScript",
+      "entreprise": "Sobeys كيبيك",
+      "lieu": "كندا",
+      "periode": "2013-2014",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "التقنيات المستخدمة",
+      "technologies": ["SQL Oracle", "SQL Server Management", "Jquery UI / Easyui", "Codeigniter", "Smart SVN"],
+      "taches": [
+        "تحليل جميع التطبيقات القائمة.",
+        "اختبار عدة تطبيقات على متصفح Internet Explorer (7، 8، 9) وإعداد توثيق شامل لهذه الاختبارات.",
+        "تطوير قسم جديد للأسئلة الشائعة (FAQ) للمستخدمين استناداً إلى النسخة القديمة.",
+        "إعادة تطوير خدمة تحديد المواقع على الخريطة بالإصدار V3 من Google Maps (JS) استناداً إلى Google MapAPI (PHP) للمواقع التالية: www.bonichoix.com وwww.rachelle-bery.com وwww.marchestradition.com، مع إضافات بمبادرة شخصية: مسارات الدراجات والمشاة (عند قرب المتجر)، إصلاح أخطاء IE7 وIE8 وIE9 أثناء الترحيل وكتابة دليل تعليمي.",
+        "إعادة تطوير الواجهة الخلفية والأمامية لإدارة المستندات مع التحقق من صلاحيات وصول المستخدمين واستبدال مكتبة JSTree بمكتبة EasyUI Tree، بالإضافة إلى اقتراح وتنفيذ البحث عن المتاجر بالاسم والرقم والعرض على دفعات (باستخدام Ajax) لتحسين زمن العرض.",
+        "إعادة تطوير الواجهة الخلفية والأمامية لتطبيق إدارة التوصيل وإدارة الوظائف باستخدام EasyUI ودمج جدول البيانات EasyUI DataGrid مع التحقق من صلاحيات المستخدمين وتحسين الأداء.",
+        "تطوير تطبيقات صغيرة حسب الطلبات المؤقتة (الاجتماعات، الجرد، الاتفاقيات، إلخ).",
+        "تطوير تطبيق كبير جديد، بناءً على فكرة اقترحتها، لإدارة صفحات الويب المعلوماتية المفهرسة في جدول نحو عروض MVC CodeIgniter.",
+        "تطوير وحدات لمعالجة ملفات Excel.",
+        "إعادة تطوير وترحيل عدة تطبيقات: إدارة المسابقات، طلبات الترجمة، التوزيعات، الصور... مع التحقق من صلاحيات وصول المستخدمين وإضافة اختبارات وتفاعلات متعددة لتفادي الأخطاء.",
+        "اختبار وكتابة استعلامات SQL Oracle على SQL Management للتحقق والتدقيق."
+      ]
+    },
+    {
+      "id": "jobillico-2012",
+      "poste": "مطور PHP وJavaScript",
+      "entreprise": "Jobillico",
+      "lieu": "كندا",
+      "periode": "2012-2013",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "التقنيات المستخدمة",
+      "technologies": ["Mysql", "Phpmyadmin", "Jquery UI", "Codeigniter", "Easyphp", "Tortoise"],
+      "taches": [
+        "تطوير: تنبيهات المترشحين، واجهة المشغلين، إعدادات حسابات المترشحين، إحصائيات المترشحين، تحديد مواقع الشركات على الخريطة، وأدوات معالجة ملفات Excel الضخمة (التي تحتوي على عناوين وهواتف جميع شركات كيبيك) باستخدام PHPExcel.",
+        "ترجمة الموقع، وبمبادرة شخصية تطوير: تطبيقات البحث عن الكلمات (التعبيرات النمطية) في كامل الموقع، وتطبيقات تحرير ملفات القواميس FR/EN، وتطبيقات توليد الوحدات البرمجية للواجهة الخلفية.",
+        "إصلاح الأعطال والأخطاء البرمجية."
+      ]
+    },
+    {
+      "id": "gexel-2011",
+      "poste": "وكيل خدمة العملاء",
+      "entreprise": "Gexel",
+      "lieu": "كندا",
+      "periode": "2011-2012",
+      "categorie": "relationClient",
+      "taches": [
+        "الرد على استفسارات العملاء حول المنتجات والخدمات المقدمة وفق احتياجاتهم، وتقديم المساعدة والمعلومات اللازمة."
+      ]
+    },
+    {
+      "id": "lesitemarketing-2010",
+      "poste": "مطور PHP وJavaScript",
+      "entreprise": "LeSiteMarketing",
+      "lieu": "فرنسا",
+      "periode": "2010-2011",
+      "categorie": "developpement",
+      "technologies": ["VBA", "PHP5", "Symfony", "MySQL", "Oracle", "Windows", "Unix"],
+      "taches": [
+        "تطوير تطبيقات بلغة VBA وPHP5/Symfony، ونصوص برمجية تحت بيئتي Windows وUnix.",
+        "إنشاء قواعد بيانات تحت MySQL، وجداول في قاعدة بيانات Oracle.",
+        "تنفيذ استعلامات تحت Oracle، وترحيل البيانات من قاعدة MySQL إلى قاعدة Oracle.",
+        "صيانة وتحديث وتحسين أداء التطبيقات القائمة.",
+        "حل مختلف المشاكل والأخطاء التقنية في التطبيقات الحالية.",
+        "إعداد وثائق وأدلة الاستخدام تحت نظامي Unix وWindows."
+      ]
+    },
+    {
+      "id": "anaphore-2009",
+      "poste": "متدرب في التصميم والتطوير",
+      "entreprise": "Anaphore و LMS Imagine",
+      "lieu": "فرنسا",
+      "periode": "2009-2010",
+      "categorie": "developpement",
+      "technologies": ["PHP 4", "MySQL", "C (GSOAP)", "Python (ZSI)", "Web Services"],
+      "taches": [
+        "تطوير تطبيقات بلغة PHP 4.",
+        "إنشاء ومعالجة قواعد بيانات MySQL.",
+        "دراسة حلول خدمات الويب (Web Services).",
+        "تطوير خدمات ويب بلغة C (GSOAP) وPython (ZSI)."
+      ]
+    },
+    {
+      "id": "edf-2007",
+      "poste": "محلل مبرمج (متدرب)",
+      "entreprise": "كهرباء فرنسا (EDF) - المركز الوطني لتجهيز وإنتاج الكهرباء (CNEPE)",
+      "lieu": "فرنسا",
+      "periode": "2007",
+      "categorie": "developpement",
+      "technologies": ["VBA", "MS-Access"],
+      "taches": [
+        "تطوير تطبيقات بلغة VBA.",
+        "معالجة قواعد البيانات والجداول تحت Access."
+      ]
+    },
+    {
+      "id": "bikescene-2006",
+      "poste": "تدريب استطلاعي",
+      "entreprise": "Bikescene",
+      "lieu": "المملكة المتحدة",
+      "periode": "2006",
+      "categorie": "relationClient",
+      "taches": [
+        "المساعدة في إنجاز مختلف المهام داخل الشركة."
+      ]
+    }
+  ],
+  "autreExperience": {
+    "poste": "مساعد للحياة اليومية",
+    "organisme": "جمعية المشلولين بفرنسا (Association des paralysés de France)",
+    "lieu": "فرنسا",
+    "periode": "2005"
+  },
+  "formations": [
+    {
+      "intitule": "تكوين في الوسائط المتعددة والأمن المعلوماتي (ماستر أوروبي)",
+      "etablissement": "المعهد الجامعي المهني بأفينيون",
+      "lieu": "فرنسا",
+      "periode": "2010-2011"
+    },
+    {
+      "intitule": "تكوين في التسويق، استراتيجية المقاولة وإدارة المشاريع",
+      "etablissement": "المدرسة متعددة التقنيات بجامعة تور",
+      "lieu": "فرنسا",
+      "periode": "2005-2009"
+    },
+    {
+      "intitule": "شهادة الإجازة (البكالوريوس) في المعلوميات",
+      "etablissement": "جامعة بوردو 1",
+      "lieu": "فرنسا",
+      "periode": "2001-2004"
+    }
+  ],
+  "piedDePage": {
+    "mentionReferences": "تُقدَّم المراجع المهنية عند الطلب",
+    "mentionsLegales": "إشعار قانوني: سيرة ذاتية مهنية شخصية لأحمد سكتاوي — لا يتم جمع أو تخزين أي بيانات شخصية لأطراف ثالثة على هذا الموقع.",
+    "droitsReserves": "أحمد سكتاوي · الفقيه بن صالح، المغرب"
+  }
+}

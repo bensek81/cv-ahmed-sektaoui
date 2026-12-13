@@ -1,0 +1,202 @@
+.entete-fixe {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--fond-entete);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--bordure-fine);
+}
+
+.barre-entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--hauteur-entete);
+}
+
+.marque-cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--texte-principal);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.monogramme {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: var(--accent-primaire);
+  color: #ffffff;
+  font-family: var(--police-titre);
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+}
+
+.nom-marque {
+  font-family: var(--police-titre);
+  font-size: 1.05rem;
+}
+
+.navigation-principale {
+  display: none;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.navigation-principale a {
+  color: var(--texte-secondaire);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.navigation-principale a:hover {
+  color: var(--accent-primaire);
+}
+
+.zone-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.boite-selecteur-langue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--rayon-pill);
+  border: 1px solid var(--bordure-accent);
+  background-color: var(--fond-surface);
+  color: var(--texte-principal);
+}
+
+.selecteur-langue {
+  border: none;
+  background: transparent;
+  color: var(--texte-principal);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.selecteur-langue option {
+  background-color: var(--fond-surface);
+  color: var(--texte-principal);
+}
+
+.bouton-icone,
+.bouton-menu-mobile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--bordure-accent);
+  background-color: var(--fond-surface);
+  color: var(--texte-principal);
+}
+
+.bouton-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--rayon-pill);
+  border: none;
+  background-color: var(--accent-primaire);
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+[data-theme='sombre'] .bouton-pdf,
+[data-theme='sombre'] .monogramme {
+  color: #0b1120;
+}
+
+.bouton-pdf:hover {
+  background-color: var(--accent-primaire-survol);
+}
+
+.libelle-pdf {
+  display: none;
+}
+
+.icone-action {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.tiroir-mobile {
+  padding: 1rem 1.5rem 1.25rem;
+  border-top: 1px solid var(--bordure-fine);
+  background-color: var(--fond-surface);
+}
+
+.liens-mobiles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.liens-mobiles a {
+  color: var(--texte-principal);
+  font-weight: 600;
+}
+
+.grille-langues-mobile {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.pilule-langue {
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--rayon-pill);
+  border: 1px solid var(--bordure-accent);
+  background: var(--fond-surface-attenue);
+  color: var(--texte-principal);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.pilule-langue.active {
+  background: var(--accent-primaire);
+  border-color: var(--accent-primaire);
+  color: #ffffff;
+}
+
+.sr-uniquement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+@media (min-width: 960px) {
+  .navigation-principale {
+    display: flex;
+  }
+
+  .bouton-menu-mobile {
+    display: none;
+  }
+
+  .libelle-pdf {
+    display: inline;
+  }
+}

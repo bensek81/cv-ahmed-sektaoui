@@ -1,0 +1,318 @@
+{
+  "codeLangue": "pt",
+  "direction": "ltr",
+  "metaTitre": "Ahmed Sektaoui — Desenvolvedor Full-Stack & Consultor Web",
+  "metaDescription": "Currículo interativo e portfólio profissional de Ahmed Sektaoui: Desenvolvedor Full-Stack, Analista Programador e Consultor Web (Marrocos, Canadá, França).",
+  "navigation": {
+    "profil": "Perfil",
+    "competences": "Competências",
+    "experiences": "Experiência",
+    "formations": "Formação",
+    "contact": "Contacto",
+    "ouvrirMenu": "Abrir menu de navegação",
+    "fermerMenu": "Fechar menu de navegação"
+  },
+  "interface": {
+    "boutonImprimerPdf": "Imprimir / Descarregar PDF",
+    "boutonModeSombre": "Modo escuro",
+    "boutonModeClair": "Modo claro",
+    "selecteurLangueLibelle": "Idioma do currículo",
+    "actionAppeler": "Ligar",
+    "actionWhatsapp": "WhatsApp",
+    "actionEmail": "Enviar e-mail",
+    "titreSommaireCompetences": "Resumo de competências",
+    "titreLanguesParlees": "Idiomas falados",
+    "titreConnaissancesInformatiques": "Conhecimentos informáticos",
+    "sousTitreConnaissances": "Visão técnica estruturada por áreas de especialização",
+    "titreExperiencesTravail": "Experiência profissional",
+    "sousTitreExperiences": "Percurso cronológico do mais recente ao mais antigo",
+    "filtreToutes": "Mostrar tudo",
+    "filtreDeveloppement": "Desenvolvimento & Web",
+    "filtreRelationClient": "Atendimento ao cliente",
+    "boutonToutDeplier": "Expandir tudo",
+    "boutonToutReplier": "Recolher tudo",
+    "titreAutreExperience": "Outra experiência",
+    "titreFormation": "Formação e cursos complementares",
+    "sousTitreFormation": "Percurso académico e especializações europeias",
+    "titreContactDirect": "Contacto direto",
+    "badgeSansPhoto": "Edição tipográfica"
+  },
+  "identite": {
+    "nomComplet": "Ahmed Sektaoui",
+    "titreProfessionnel": "Desenvolvedor Full-Stack & Analista Programador",
+    "sousTitreEditorial": "Conceção e desenvolvimento de aplicações web à medida, arquiteturas PHP / JavaScript / Angular, gestão de bases de dados Oracle e MySQL e consultoria técnica internacional.",
+    "statutDisponibilite": "Disponível para projetos e colaborações",
+    "telephoneAffiche": "0707847648",
+    "telephoneLien": "tel:+212707847648",
+    "whatsappLien": "https://wa.me/212707847648",
+    "email": "ahmedbensek81@gmail.com",
+    "adresse": "Fkih Ben Salah (Marrocos) 23200",
+    "initiales": "AS"
+  },
+  "indicateurs": [
+    { "valeur": "15+ anos", "libelle": "Experiência em TI e Web" },
+    { "valeur": "4 países", "libelle": "Marrocos, Canadá, França, R.U." },
+    { "valeur": "4 idiomas", "libelle": "FR · EN (TOEIC 825) · ES · AR" },
+    { "valeur": "Full-Stack", "libelle": "Angular, Node, PHP, SQL" }
+  ],
+  "sommaireCompetences": [
+    "Experiência em análise e desenvolvimento",
+    "Capacidade de aprendizagem rápida e adaptação",
+    "Espírito de equipa",
+    "Capacidade analítica"
+  ],
+  "languesParlees": [
+    { "langue": "Francês" },
+    { "langue": "Inglês", "precision": "TOEIC: 825" },
+    { "langue": "Espanhol" },
+    { "langue": "Árabe" }
+  ],
+  "domainesInformatiques": [
+    {
+      "id": "os",
+      "titre": "Sistemas operativos",
+      "elements": [
+        "Windows (NT 4.0, 2000, XP)",
+        "Windows Vista",
+        "Windows 7",
+        "Windows 8",
+        "Linux",
+        "Unix"
+      ]
+    },
+    {
+      "id": "langages",
+      "titre": "Linguagens e ferramentas de programação",
+      "elements": ["C", "C++", "C#", "Visual Basic", "SQL", "LISP", "ASM", "Prolog", "Java"]
+    },
+    {
+      "id": "web",
+      "titre": "Desenvolvimento Web",
+      "elements": [
+        "HTML",
+        "JavaScript",
+        "PHP4",
+        "PHP5",
+        "Symfony",
+        "Codeigniter",
+        "Magento",
+        "Drupal",
+        "Symfony 2",
+        "CMS DotClear",
+        "CSS",
+        "JEE",
+        "Twig",
+        "Jquery ui"
+      ]
+    },
+    {
+      "id": "admin-bdd",
+      "titre": "Ferramentas de administração de Bases de Dados",
+      "elements": ["Hyperion", "SQL DEVELOPER", "PhpMyAdmin"]
+    },
+    {
+      "id": "ide",
+      "titre": "Ambientes de desenvolvimento",
+      "elements": ["Eclipse", "NetBeans", "Visual Studio (2008)", "Webdev", "Windev"]
+    },
+    {
+      "id": "conception",
+      "titre": "Conceção e modelação",
+      "elements": ["UML", "Merise"]
+    },
+    {
+      "id": "bdd",
+      "titre": "Bases de dados",
+      "elements": ["Oracle", "MySQL", "Access"]
+    },
+    {
+      "id": "bureautique",
+      "titre": "Ferramentas de produtividade",
+      "elements": ["MS-Word", "MS-Excel", "MS-PowerPoint", "MS-Access", "Acrobat Reader"]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "freelance-2019",
+      "poste": "Freelance",
+      "entreprise": "Independente - Internet",
+      "lieu": "Marrocos",
+      "periode": "2019-2024",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "Stack moderno",
+      "technologies": ["Angular", "Node.js", "Express", "PHP/SQL", "Firebase", "Cloudflare", "SEO"],
+      "taches": [
+        "Conceção, desenvolvimento e implementação de websites institucionais, portais profissionais e aplicações web full-stack à medida (Angular, Node.js, Express, PHP/SQL, Firebase, Cloudflare).",
+        "Criação e gestão completa de lojas de comércio eletrónico (integração de catálogos de produtos, fluxos de encomenda, otimização da taxa de conversão e pagamento/encomenda direta).",
+        "Integração de APIs de terceiros, desenvolvimento de soluções de back-office, automatização de processos empresariais e gestão de bases de dados.",
+        "Estratégia digital, otimização para motores de busca (SEO), otimização de desempenho web e acompanhamento técnico de clientes internacionais."
+      ]
+    },
+    {
+      "id": "acosys-2015",
+      "poste": "Desenvolvedor PHP JavaScript",
+      "entreprise": "Acosys Consulting Quebeque",
+      "lieu": "Canadá",
+      "periode": "2015-2016",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "Utilizados",
+      "technologies": ["Mysql", "SQL Server Management", "Jquery UI", "Magento", "Drupal", "SVN", "VBA", "VB.NET"],
+      "taches": [
+        "Responsável pela implementação de um website de rastreamento de erros com base em software de código aberto.",
+        "Análise de bases de dados com esquemas e explicações detalhadas.",
+        "Responsável por um projeto do Ministério da Saúde relativo às intervenções de médicos em todo o país junto das comunidades acadianas, desenvolvido em VBA.",
+        "Migração do website existente https://www.medoaffinity.com/ a partir do respetivo fornecedor de alojamento e configuração de um ambiente de desenvolvimento, resolvendo erros e falhas de redirecionamento e implementando uma base de dados fictícia com gestão de dados fora de capacidade.",
+        "Correção de outras aplicações existentes e proposta de novas soluções.",
+        "Resolução de erros críticos relativos à adição de subscritores e elaboração de um manual de utilização.",
+        "Análise e implementação de um projeto em VB.NET referente também às inscrições dos acadianos."
+      ]
+    },
+    {
+      "id": "gexel-2015",
+      "poste": "Agente de atendimento ao cliente",
+      "entreprise": "Gexel Quebeque",
+      "lieu": "Canadá",
+      "periode": "Outubro, Novembro, Dezembro de 2015",
+      "categorie": "relationClient",
+      "taches": [
+        "Responder aos pedidos de informação dos clientes sobre os produtos e serviços oferecidos consoante as suas necessidades, prestar assistência e fornecer a informação necessária."
+      ]
+    },
+    {
+      "id": "sobeys-2013",
+      "poste": "Desenvolvedor PHP JavaScript",
+      "entreprise": "Sobeys Quebeque",
+      "lieu": "Canadá",
+      "periode": "2013-2014",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "Utilizados",
+      "technologies": ["SQL Oracle", "SQL Server Management", "Jquery UI / Easyui", "Codeigniter", "Smart SVN"],
+      "taches": [
+        "Análise de todas as aplicações existentes.",
+        "Testes de várias aplicações no Internet Explorer (7, 8, 9) e redação da respetiva documentação de testes.",
+        "Desenvolvimento de uma nova secção de Perguntas Frequentes (FAQ) para utilizadores com base na anterior.",
+        "Redesenvolvimento da localização em mapa versão V3 do Google Maps (JS) com base na Google MapAPI (PHP) para os sites www.bonichoix.com, www.rachelle-bery.com e www.marchestradition.com; por proposta própria: melhorias com adição de percursos de bicicleta e a pé (quando a loja está próxima), correção de erros no IE7, IE8 e IE9 durante a migração e redação de documentação (tutorial).",
+        "Redesenvolvimento back-end e front-end da gestão documental, verificando os direitos de acesso dos utilizadores e substituindo a biblioteca JSTree por EasyUI Tree + por proposta própria melhorias com pesquisa de loja por nome e número e apresentação em lotes (usando Ajax) para otimização do tempo de carregamento.",
+        "Redesenvolvimento back-end e front-end da aplicação de gestão de entregas e gestão de empregos com EasyUI e integração do DataGrid EasyUI, verificando direitos de acesso dos utilizadores e aplicando otimizações.",
+        "Desenvolvimento de pequenas aplicações mediante pedidos temporários (Reuniões, Inventário, Acordos, etc.).",
+        "Desenvolvimento de uma nova grande aplicação, ideia por mim proposta, para a gestão de páginas web informativas indexadas numa tabela para vistas MVC CodeIgniter.",
+        "Desenvolvimento de processamento de ficheiros Excel.",
+        "Redesenvolvimento (migração) de várias aplicações: gestão de passatempos, pedidos de tradução, distribuições, fotografias... verificando os direitos de acesso dos utilizadores e adicionando testes e interações com o utilizador para evitar erros.",
+        "Testes e escrita de consultas SQL Oracle no SQL Management para verificações."
+      ]
+    },
+    {
+      "id": "jobillico-2012",
+      "poste": "Desenvolvedor PHP JavaScript",
+      "entreprise": "Jobillico",
+      "lieu": "Canadá",
+      "periode": "2012-2013",
+      "categorie": "developpement",
+      "etiquetteTechnologies": "Utilizados",
+      "technologies": ["Mysql", "Phpmyadmin", "Jquery UI", "Codeigniter", "Easyphp", "Tortoise"],
+      "taches": [
+        "Desenvolvimento de alertas para candidatos, interface de empregadores, definições de conta para candidatos, estatísticas de candidatos, localização de empresas em mapa e ferramentas de processamento de ficheiros Excel volumosos (contendo moradas e telefones de todas as empresas do Quebeque) com PHPExcel.",
+        "Tradução do website e, por proposta própria, desenvolvimento de aplicações de pesquisa de palavras (expressões regulares) em todo o site, edição de ficheiros de dicionários FR/EN e geração de módulos para o back-end.",
+        "Resolução de erros (bug fixing)."
+      ]
+    },
+    {
+      "id": "gexel-2011",
+      "poste": "Agente de atendimento ao cliente",
+      "entreprise": "Gexel",
+      "lieu": "Canadá",
+      "periode": "2011-2012",
+      "categorie": "relationClient",
+      "taches": [
+        "Responder aos pedidos de informação dos clientes sobre os produtos e serviços oferecidos consoante as suas necessidades, prestar assistência e fornecer a informação necessária."
+      ]
+    },
+    {
+      "id": "lesitemarketing-2010",
+      "poste": "Desenvolvedor PHP JavaScript",
+      "entreprise": "LeSiteMarketing",
+      "lieu": "França",
+      "periode": "2010-2011",
+      "categorie": "developpement",
+      "technologies": ["VBA", "PHP5", "Symfony", "MySQL", "Oracle", "Windows", "Unix"],
+      "taches": [
+        "Desenvolver aplicações em VBA e em PHP5/Symfony, bem como scripts em Windows e Unix.",
+        "Criar bases de dados em MySQL e tabelas numa base de dados Oracle.",
+        "Executar consultas em Oracle e migrar dados de uma base de dados MySQL para uma base de dados Oracle.",
+        "Manter, atualizar e otimizar as aplicações existentes.",
+        "Resolver diversos problemas e erros nas aplicações existentes.",
+        "Redigir documentação para utilizadores em ambientes Unix e Windows."
+      ]
+    },
+    {
+      "id": "anaphore-2009",
+      "poste": "Estagiário em Conceção e Desenvolvimento",
+      "entreprise": "Anaphore e LMS Imagine",
+      "lieu": "França",
+      "periode": "2009-2010",
+      "categorie": "developpement",
+      "technologies": ["PHP 4", "MySQL", "C (GSOAP)", "Python (ZSI)", "Web Services"],
+      "taches": [
+        "Desenvolver aplicações em PHP 4.",
+        "Criar e manipular bases de dados MySQL.",
+        "Estudar soluções de Web Services.",
+        "Desenvolver Web Services em C (GSOAP) e Python (ZSI)."
+      ]
+    },
+    {
+      "id": "edf-2007",
+      "poste": "Analista Programador (estagiário)",
+      "entreprise": "Électricité de France (EDF) - Centro Nacional de Equipamento e Produção de Eletricidade (CNEPE)",
+      "lieu": "França",
+      "periode": "2007",
+      "categorie": "developpement",
+      "technologies": ["VBA", "MS-Access"],
+      "taches": [
+        "Desenvolver aplicações em VBA.",
+        "Manipular bases de dados e tabelas em MS Access."
+      ]
+    },
+    {
+      "id": "bikescene-2006",
+      "poste": "Estágio de observação",
+      "entreprise": "Bikescene",
+      "lieu": "Reino Unido",
+      "periode": "2006",
+      "categorie": "relationClient",
+      "taches": [
+        "Auxiliar na realização de diversas tarefas na empresa."
+      ]
+    }
+  ],
+  "autreExperience": {
+    "poste": "Auxiliar de apoio pessoal",
+    "organisme": "Association des paralysés de France",
+    "lieu": "França",
+    "periode": "2005"
+  },
+  "formations": [
+    {
+      "intitule": "Formação em Multimédia e Segurança (Mestrado Europeu)",
+      "etablissement": "Institut universitaire professionnel d'Avignon",
+      "lieu": "França",
+      "periode": "2010-2011"
+    },
+    {
+      "intitule": "Formação em Marketing, Estratégia Empresarial e Gestão de Projetos",
+      "etablissement": "École polytechnique de l'université de Tours",
+      "lieu": "França",
+      "periode": "2005-2009"
+    },
+    {
+      "intitule": "Licenciatura / Bacharelato Universitário em Informática",
+      "etablissement": "Université Bordeaux 1",
+      "lieu": "França",
+      "periode": "2001-2004"
+    }
+  ],
+  "piedDePage": {
+    "mentionReferences": "Referências fornecidas mediante pedido",
+    "mentionsLegales": "Aviso legal: Currículo profissional pessoal de Ahmed Sektaoui — Nenhuns dados pessoais de terceiros são recolhidos ou armazenados neste site.",
+    "droitsReserves": "Ahmed Sektaoui · Fkih Ben Salah, Marrocos"
+  }
+}

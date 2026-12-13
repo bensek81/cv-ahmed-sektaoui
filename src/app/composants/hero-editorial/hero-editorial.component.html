@@ -1,0 +1,118 @@
+<section id="profil" class="hero-editorial">
+  <div class="conteneur-editorial">
+    <!-- Bandeau de statut éditorial sans photo -->
+    <div class="rangee-statut">
+      <span class="pastille-disponibilite">
+        <span class="point-statut" aria-hidden="true"></span>
+        {{ donnees().identite.statutDisponibilite }}
+      </span>
+      <span class="badge-edition no-imprimer">{{ donnees().interface.badgeSansPhoto }}</span>
+    </div>
+
+    <!-- Grille asymétrique typographique : Identité à gauche, Contact & Sommaire à droite -->
+    <div class="grille-hero">
+      <div class="colonne-identite">
+        <h1 class="nom-principal">{{ donnees().identite.nomComplet }}</h1>
+        <p class="titre-metier">{{ donnees().identite.titreProfessionnel }}</p>
+        <p class="resume-editorial">{{ donnees().identite.sousTitreEditorial }}</p>
+
+        <!-- Indicateurs clés -->
+        <div class="grille-indicateurs">
+          @for (indicateur of donnees().indicateurs; track indicateur.libelle) {
+            <div class="carte-indicateur">
+              <span class="valeur-indicateur">{{ indicateur.valeur }}</span>
+              <span class="libelle-indicateur">{{ indicateur.libelle }}</span>
+            </div>
+          }
+        </div>
+      </div>
+
+      <!-- Carte structurée des coordonnées directes cliquables -->
+      <aside id="contact" class="carte-contact bloc-sommaire">
+        <h2 class="titre-encadre">{{ donnees().interface.titreContactDirect }}</h2>
+
+        <ul class="liste-coordonnees">
+          <li>
+            <span class="icone-cercle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <div class="contenu-coord">
+              <a [href]="donnees().identite.telephoneLien" dir="ltr" class="lien-principal">
+                {{ donnees().identite.telephoneAffiche }}
+              </a>
+              <div class="liens-rapides-tel no-imprimer">
+                <a [href]="donnees().identite.telephoneLien" class="puce-action">
+                  {{ donnees().interface.actionAppeler }}
+                </a>
+                <a
+                  [href]="donnees().identite.whatsappLien"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="puce-action whatsapp"
+                >
+                  {{ donnees().interface.actionWhatsapp }}
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <span class="icone-cercle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <div class="contenu-coord">
+              <a [href]="'mailto:' + donnees().identite.email" dir="ltr" class="lien-principal">
+                {{ donnees().identite.email }}
+              </a>
+            </div>
+          </li>
+
+          <li>
+            <span class="icone-cercle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <div class="contenu-coord">
+              <span class="texte-coord">{{ donnees().identite.adresse }}</span>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Langues parlées -->
+        <div class="sous-bloc-langues">
+          <h3 class="sous-titre-encadre">{{ donnees().interface.titreLanguesParlees }}</h3>
+          <div class="liste-langues-parlees">
+            @for (langue of donnees().languesParlees; track langue.langue) {
+              <span class="badge-langue">
+                {{ langue.langue }}
+                @if (langue.precision) {
+                  <strong class="precision-langue" dir="ltr">({{ langue.precision }})</strong>
+                }
+              </span>
+            }
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Bandeau Sommaire des compétences -->
+    <div class="bloc-sommaire-competences bloc-sommaire">
+      <h2 class="sous-titre-encadre">{{ donnees().interface.titreSommaireCompetences }}</h2>
+      <ul class="grille-sommaire">
+        @for (atout of donnees().sommaireCompetences; track atout) {
+          <li class="item-sommaire">
+            <span class="marqueur-losange" aria-hidden="true">◆</span>
+            <span>{{ atout }}</span>
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+</section>
